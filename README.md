@@ -13,7 +13,7 @@ I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the 
 Since March 2026 I have been a Research Assistant in the **PUCP Microelectronics Group**, under the supervision of **PhD. Manuel Monge**, working on low-power analog ICs for neural implants. My current project is a switched-capacitor DC-DC converter in the IHP SG13G2 130 nm process:
 https://github.com/migueljulcaavila/migueljulcaavila/blob/main/README.md
 - A cross-coupled (Nakagome) voltage doubler from 1.4 V to 2.8 V, designed for a 5 mA load, reaching about 90% efficiency in simulation.
-- A ×2.5 charge pump that combines the doubler, a 2:1 divider and a second cross-coupled cell, with a hysteretic regulator to keep the output at 3.3 V.
+- A ×2.5 charge pump that combines the doubler, a 2:1 divider and a second cross-coupled cell, to keep the output at 3.3 V.
 
 The whole design flow is done with open-source tools (Xschem and ngspice). The repository is private for now because the work is still in progress.
 
