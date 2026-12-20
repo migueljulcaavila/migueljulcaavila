@@ -42,7 +42,6 @@ I work as a Technology Consultant in the data engineering area at **Management S
 - **Documentation:** LaTeX
 
 ## Contact
-
-[LinkedIn](https://www.linkedin.com/in/TU-USUARIO) · tu.correo@ejemplo.com
+majulcaa03@gmail.com
 
 Languages: Spanish (native), English (C1, TOEFL iBT 100)
