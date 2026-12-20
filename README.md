@@ -25,7 +25,7 @@ I am also a researcher in the **PUCP Photonics group**, where I am starting to w
 
 ## Teaching
 
-Since August 2024 I have worked as a Teaching Assistant (Jefe de Práctica) in the Electrical and Electronic Engineering department at PUCP, in courses such as Electrical Machines I, Electrical Circuits II, Digital Circuits and Systems, and Industrial Electrotechnics. I lead lab sessions, help students with their implementations and grade their work. Since March 2025 I have also worked in the Electrical Machines Laboratory, on LQR control of a DC motor, an AC/DC converter and data acquisition in C.
+Since August 2024 I have worked as a Teaching Assistant in the Electrical and Electronic Engineering department at PUCP, in courses such as Electrical Machines I, Electrical Circuits II, Digital Circuits and Systems, and Industrial Electrotechnics. I lead lab sessions, help students with their implementations and grade their work. Since March 2025 I have also worked in the Electrical Machines Laboratory, on LQR control of a DC motor, an AC/DC converter and data acquisition in C.
 
 ## Industry experience
 
