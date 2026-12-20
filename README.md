@@ -6,16 +6,16 @@ Hello, I'm Miguel. I am an electronic engineer from PUCP and my main interest is
 
 ## Academic background
 
-I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the top 10% of my class (Décimo Superior), with a cumulative GPA of 15.63/20 (3.7/4.0), which I ranked first in several courses. The courses I enjoyed the most were Microelectronics, Analog IC Design and Analog Circuits, the last one taught entirely in English.
+I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the top 10% of my class (Décimo Superior), with a cumulative GPA of 15.63/20 (3.65/4.0, WES). I ranked first in several courses, and the ones I enjoyed the most were Microelectronics, Analog IC Design and Analog Circuits, the last one taught entirely in English.
 
 ## Research
 
-Since March 2026 I have been a Research Assistant in the **PUCP Microelectronics Group**, under the supervision of **PhD. Manuel Monge**, working on low-power analog ICs for neural implants. My current project is a switched-capacitor DC-DC converter in the IHP SG13G2 130 nm process:
-https://github.com/migueljulcaavila/migueljulcaavila/blob/main/README.md
+Since March 2026 I have been a Research Assistant in the **PUCP Microelectronics Group**, under the supervision of **Dr. Manuel Monge**, working on low-power analog ICs for neural implants. My current project is a switched-capacitor DC-DC converter in the IHP SG13G2 130 nm process:
+
 - A cross-coupled (Nakagome) voltage doubler from 1.4 V to 2.8 V, designed for a 5 mA load, reaching about 90% efficiency in simulation.
 - A ×2.5 charge pump that combines the doubler, a 2:1 divider and a second cross-coupled cell, to keep the output at 3.3 V.
 
-The whole design flow is done with open-source tools (Xschem and ngspice). 
+The whole design flow is done with open-source tools (Xschem and ngspice).
 
 I am also a researcher in the **PUCP Photonics group**, where I am starting to work on hardware for photonic integrated chips.
 
@@ -29,15 +29,17 @@ Since August 2024 I have worked as a Teaching Assistant (Jefe de Práctica) in t
 
 ## Industry experience
 
-I work as a Technology Consultant at **Management Solutions**, mainly in data engineering for data governance projects with clients in the banking, consumer goods and retail sectors. My work includes analyzing and documenting data pipelines in Azure Data Factory and Azure Databricks (Unity Catalog), tracing data lineage from the source systems to the Power BI reports, and building data dictionaries and technical documentation.
+I work as a Technology Consultant in the data engineering area at **Management Solutions**, on projects for clients in the banking, consumer goods and retail sectors. I work with data platforms on Azure: I analyze and document data pipelines in Azure Data Factory and notebooks in Azure Databricks, trace how the data flows from the source systems to the Power BI reports, and manage the metadata of the data assets in Unity Catalog.
 
 ## Skills
 
-- **IC design:** Xschem, ngspice, IHP SG13G2 PDK
-- **Programming:** Python, C/C++, SQL, MATLAB/Simulink
-- **Embedded systems:** ESP32 (ESP-IDF)
-- **Data:** Azure Databricks, Azure Data Factory, Power BI
-- **Other:** LaTeX
+- **Analog IC design:** transistor-level design and simulation of switched-capacitor converters, charge pumps, comparators and op-amps
+- **IC design tools:** Xschem, ngspice, IHP SG13G2 open-source PDK
+- **Power electronics and control:** PCB design, AC/DC converters, state-space control (LQR, observers)
+- **Embedded systems:** ESP32 (ESP-IDF), C, assembly
+- **Programming:** Python, C/C++, MATLAB/Simulink
+- **Data engineering:** SQL, Azure Data Factory, Azure Databricks, Unity Catalog, Power BI
+- **Documentation:** LaTeX
 
 ## Contact
 
