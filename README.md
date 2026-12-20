@@ -6,14 +6,12 @@ Hello, I'm Miguel. I am an electronic engineer from PUCP and my main interest is
 
 ## Academic background
 
-I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the top 10% of my class (Décimo Superior), with a cumulative GPA of 15.63/20 (3.65/4.0 according to WES). I ranked first in several courses, among them Digital Design (1st out of 192 students), Power Electronics and Control Theory I. The courses I enjoyed the most were Microelectronics, Analog IC Design and Analog Circuits, the last one taught entirely in English.
-
-Outside the classroom I was Academic Director of the student association (AEE) in 2024, where I organized workshops and took part in the curriculum review, and I was part of the logistics team of the IEEE UFFC student chapter in 2023.
+I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the top 10% of my class (Décimo Superior), with a cumulative GPA of 15.63/20 (3.65/4.0 according to WES), which I ranked first in several courses. The courses I enjoyed the most were Microelectronics, Analog IC Design and Analog Circuits, the last one taught entirely in English.
 
 ## Research
 
 Since March 2026 I have been a Research Assistant in the **PUCP Microelectronics Group**, under the supervision of **Prof. Manuel Monge**, working on low-power analog ICs for neural implants. My current project is a switched-capacitor DC-DC converter in the IHP SG13G2 130 nm process:
-
+https://github.com/migueljulcaavila/migueljulcaavila/blob/main/README.md
 - A cross-coupled (Nakagome) voltage doubler from 1.4 V to 2.8 V, designed for a 5 mA load, reaching about 90% efficiency in simulation.
 - A ×2.5 charge pump that combines the doubler, a 2:1 divider and a second cross-coupled cell, with a hysteretic regulator to keep the output at 3.3 V.
 
