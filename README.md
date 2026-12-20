@@ -2,7 +2,7 @@
 
 **Electronic Engineer · Pontificia Universidad Católica del Perú (PUCP) · Lima, Peru**
 
-Hello, I'm Miguel. I am an electronic engineer from PUCP and my main interest is analog and mixed-signal integrated circuit design, especially low-power circuits for biomedical applications. I am currently working in research at my university and preparing to continue with graduate studies in microelectronics.
+Hello, I'm Miguel. I am an electronic engineer from PUCP and my main interest is analog and mixed-signal integrated circuit design, especially low-power circuits for biomedical applications. I am currently working in research at my university.
 
 ## Academic background
 
