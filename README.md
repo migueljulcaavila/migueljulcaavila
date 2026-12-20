@@ -6,7 +6,7 @@ Hello, I'm Miguel. I am an electronic engineer from PUCP and my main interest is
 
 ## Academic background
 
-I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the top 10% of my class (Décimo Superior), with a cumulative GPA of 15.63/20 (3.65/4.0 according to WES), which I ranked first in several courses. The courses I enjoyed the most were Microelectronics, Analog IC Design and Analog Circuits, the last one taught entirely in English.
+I studied Electronic Engineering at PUCP from 2020 to 2025 and graduated in the top 10% of my class (Décimo Superior), with a cumulative GPA of 15.63/20 (3.7/4.0), which I ranked first in several courses. The courses I enjoyed the most were Microelectronics, Analog IC Design and Analog Circuits, the last one taught entirely in English.
 
 ## Research
 
