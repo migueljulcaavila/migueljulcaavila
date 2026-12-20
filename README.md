@@ -15,7 +15,7 @@ https://github.com/migueljulcaavila/migueljulcaavila/blob/main/README.md
 - A cross-coupled (Nakagome) voltage doubler from 1.4 V to 2.8 V, designed for a 5 mA load, reaching about 90% efficiency in simulation.
 - A ×2.5 charge pump that combines the doubler, a 2:1 divider and a second cross-coupled cell, to keep the output at 3.3 V.
 
-The whole design flow is done with open-source tools (Xschem and ngspice). The repository is private for now because the work is still in progress.
+The whole design flow is done with open-source tools (Xschem and ngspice). 
 
 I am also a researcher in the **PUCP Photonics group**, where I am starting to work on hardware for photonic integrated chips.
 
